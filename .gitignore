@@ -1,0 +1,9 @@
+target/
+*.log
+*.log.*
+*.txt
+.vscode/
+.idea/
+*.class
+*.war
+*.jar
